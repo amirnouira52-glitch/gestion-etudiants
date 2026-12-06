@@ -8,13 +8,14 @@
 
     <title>Gestion des étudiants</title>
 
+    <!-- Fichier CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Header -->
     <header>
-        <link rel="stylesheet" href="style.css">
         <h1>Gestion des étudiants</h1>
         <p>Administration universitaire</p>
     </header>
@@ -23,6 +24,7 @@
 
         <!-- Section Statistiques -->
         <section class="statistics">
+
             <h2>Statistiques</h2>
 
             <div class="stat-card">
@@ -34,10 +36,12 @@
                 <h3>Répartition par filière</h3>
                 <ul id="fieldStats"></ul>
             </div>
+
         </section>
 
         <!-- Section Ajouter un étudiant -->
         <section class="form-section">
+
             <h2>Ajouter un étudiant</h2>
 
             <form id="studentForm">
@@ -97,10 +101,12 @@
             </form>
 
             <p id="message"></p>
+
         </section>
 
         <!-- Section Liste des étudiants -->
         <section class="students-section">
+
             <h2>Liste des étudiants</h2>
 
             <input
@@ -110,6 +116,7 @@
             >
 
             <table>
+
                 <thead>
                     <tr>
                         <th>Numéro</th>
@@ -122,9 +129,10 @@
                     </tr>
                 </thead>
 
-                <tbody id="studentList">
-                </tbody>
+                <tbody id="studentList"></tbody>
+
             </table>
+
         </section>
 
     </main>
@@ -133,4 +141,5 @@
     <script src="script.js"></script>
 
 </body>
+
 </html>

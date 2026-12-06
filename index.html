@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestion des étudiants</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <link rel="stylesheet" href="style.css">
+        <h1>Gestion des étudiants</h1>
+        <p>Administration universitaire</p>
+    </header>
+
+    <main>
+
+        <!-- Section Statistiques -->
+        <section class="statistics">
+            <h2>Statistiques</h2>
+
+            <div class="stat-card">
+                <h3>Nombre total d'étudiants</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Répartition par filière</h3>
+                <ul id="fieldStats"></ul>
+            </div>
+        </section>
+
+        <!-- Section Ajouter un étudiant -->
+        <section class="form-section">
+            <h2>Ajouter un étudiant</h2>
+
+            <form id="studentForm">
+
+                <input
+                    type="text"
+                    id="numero"
+                    placeholder="Numéro étudiant"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="nom"
+                    placeholder="Nom"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="prenom"
+                    placeholder="Prénom"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email"
+                    required
+                >
+
+                <select id="filiere" required>
+                    <option value="">Choisir une filière</option>
+                    <option value="Informatique">Informatique</option>
+                    <option value="IoT">IoT</option>
+                    <option value="Réseaux">Réseaux</option>
+                    <option value="Gestion">Gestion</option>
+                </select>
+
+                <select id="niveau" required>
+                    <option value="">Choisir le niveau</option>
+                    <option value="1ère année">1ère année</option>
+                    <option value="2ème année">2ème année</option>
+                    <option value="3ème année">3ème année</option>
+                    <option value="Master">Master</option>
+                </select>
+
+                <button type="submit" id="submitBtn">
+                    Ajouter l'étudiant
+                </button>
+
+                <button type="button" id="cancelEdit" hidden>
+                    Annuler la modification
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <!-- Section Liste des étudiants -->
+        <section class="students-section">
+            <h2>Liste des étudiants</h2>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Rechercher un étudiant..."
+            >
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Numéro</th>
+                        <th>Nom</th>
+                        <th>Prénom</th>
+                        <th>Email</th>
+                        <th>Filière</th>
+                        <th>Niveau</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentList">
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <!-- Fichier JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
